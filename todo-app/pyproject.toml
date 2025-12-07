@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "todo_cli"
+version = "0.1.0"
+authors = [
+  { name="AI", email="ai@example.com" },
+]
+description = "A simple command-line to-do application."
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+todo = "todo_cli_entrypoint:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

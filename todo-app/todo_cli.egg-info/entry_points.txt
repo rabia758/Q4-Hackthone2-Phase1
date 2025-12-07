@@ -1,0 +1,2 @@
+[console_scripts]
+todo = console_script:main
